@@ -2,6 +2,10 @@
 
 # Laravel Go TikTok Ads
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-tiktok-ads?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-tiktok-ads/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-tiktok-ads/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-tiktok-ads/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-tiktok-ads?style=flat-square)](LICENSE.md)
+
 TikTok Marketing API client for [Laravel for Go](https://go.laravel.com): advertiser info, campaigns (list, create, status), ad groups, integrated reports and custom audiences.
 
 Go port of [jeffersongoncalves/laravel-tiktok-ads](https://github.com/jeffersongoncalves/laravel-tiktok-ads). Where the PHP package returns `null` on failure, every method here returns an `error`: an error status or a body `code` other than 0 is a `*tiktokads.APIError`; a missing advertiser is `tiktokads.ErrMissingAdvertiser`.
